@@ -1,3 +1,5 @@
+> **Frozen (2026-12-23).** This project is no longer developed or maintained. The attention and notification problem it addressed is now handled by the core agent tools and UI harnesses themselves. Existing releases and npm packages remain installable. See [FREEZE.md](./FREEZE.md).
+
 <div align="center">
 
 # Aperture
